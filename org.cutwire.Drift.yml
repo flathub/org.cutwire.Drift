@@ -95,6 +95,8 @@ modules:
         -DONNXRUNTIME_ROOT=/app
         -DDRIFT_FETCH_JUCE=OFF
         -DDRIFT_JUCE_DIR=juce
+        -DDRIFT_FETCH_LIBREMIDI=OFF
+        -DDRIFT_LIBREMIDI_DIR=libremidi
         -DDRIFT_UPDATE_FEED_URL=
         -DDRIFT_DISTRIBUTION=flathub
         -DDRIFT_AUTO_UPDATE_TRANSLATIONS=OFF
@@ -103,13 +105,17 @@ modules:
     sources:
       - type: git
         url: https://github.com/CutWire-Studios/Drift.git
-        tag: v0.9.4
-        commit: dd1dc79a3df00f11d060f62871fa49106978aa5d
+        tag: v1.0.0
+        commit: c92b2771f05ec47e46b79d6c0d4d9012b98cb32b
       - type: git
         url: https://github.com/juce-framework/JUCE.git
         tag: 8.0.15
         commit: 91ad83ae34a81e0833b1a2b0866f54846370ae53
         dest: juce
+      - type: archive
+        url: https://github.com/celtera/libremidi/archive/1f62921ad06ea7cde180d3dd392d24e6b3e07627.tar.gz
+        sha256: 6211b75c82f52fa302d7b0edbceb4f552c8e9e848b93238bf0a4af5c31f826fc
+        dest: libremidi
       - type: archive
         url: https://github.com/google/skia/archive/e7c90ecca9444fe09598f1630ab7cee2c0ee027a.tar.gz
         sha256: 7b5158952ebc4e2ce8de19f036b7613e266705003469579d9e98070ead62fc3b
